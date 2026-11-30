@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-11-23T08:33:52Z",
+  "collected_at_utc": "2026-11-30T08:43:45Z",
   "cost_eur": 0.0,
   "items": [
     {
@@ -8,8 +8,8 @@
       "projects": [
         "WORKSTATION-IA"
       ],
-      "stars": 4167,
-      "open_issues": 37,
+      "stars": 4317,
+      "open_issues": 38,
       "pushed_at": "2026-11-19T15:43:05Z",
       "license_spdx": "Apache-2.0",
       "latest_release": null,
@@ -24,9 +24,9 @@
         "AMBRESSENCE",
         "SYNTESIA"
       ],
-      "stars": 4087,
+      "stars": 4100,
       "open_issues": 359,
-      "pushed_at": "2026-11-22T20:51:06Z",
+      "pushed_at": "2026-11-30T07:44:27Z",
       "license_spdx": "Apache-2.0",
       "latest_release": "v3.6.1",
       "release_date": "2026-11-18T21:48:51Z",
@@ -39,12 +39,12 @@
       "projects": [
         "ALL"
       ],
-      "stars": 47158,
-      "open_issues": 1142,
-      "pushed_at": "2026-11-20T18:16:28Z",
+      "stars": 47340,
+      "open_issues": 1146,
+      "pushed_at": "2026-11-27T12:21:32Z",
       "license_spdx": "MIT",
-      "latest_release": "v2.105.0",
-      "release_date": "2026-11-18T00:18:35Z",
+      "latest_release": "v2.106.0",
+      "release_date": "2026-11-25T22:48:46Z",
       "archived": false,
       "status": "OK"
     },
@@ -54,12 +54,12 @@
       "projects": [
         "WORKSTATION-IA"
       ],
-      "stars": 24743,
-      "open_issues": 2140,
-      "pushed_at": "2026-11-23T08:30:18Z",
+      "stars": 26347,
+      "open_issues": 2135,
+      "pushed_at": "2026-11-30T08:42:55Z",
       "license_spdx": "NOASSERTION",
-      "latest_release": "v0.17.3",
-      "release_date": "2026-11-22T17:46:11Z",
+      "latest_release": "v0.18.2",
+      "release_date": "2026-11-30T06:15:04Z",
       "archived": false,
       "status": "OK"
     },
@@ -69,12 +69,12 @@
       "projects": [
         "WORKSTATION-IA"
       ],
-      "stars": 5459,
-      "open_issues": 536,
-      "pushed_at": "2026-11-20T17:39:55Z",
+      "stars": 5539,
+      "open_issues": 585,
+      "pushed_at": "2026-11-27T17:21:12Z",
       "license_spdx": "Apache-2.0",
-      "latest_release": "v3.1.4",
-      "release_date": "2026-11-20T15:46:35Z",
+      "latest_release": "v3.1.5",
+      "release_date": "2026-11-24T16:19:56Z",
       "archived": false,
       "status": "OK"
     },
@@ -84,9 +84,9 @@
       "projects": [
         "WORKSTATION-IA"
       ],
-      "stars": 228691,
-      "open_issues": 4103,
-      "pushed_at": "2026-11-23T08:33:20Z",
+      "stars": 230089,
+      "open_issues": 4166,
+      "pushed_at": "2026-11-30T08:38:41Z",
       "license_spdx": "MIT",
       "latest_release": "v1.19.6",
       "release_date": "2026-11-17T07:21:32Z",
@@ -99,8 +99,8 @@
       "projects": [
         "ALL"
       ],
-      "stars": 27538,
-      "open_issues": 129,
+      "stars": 27762,
+      "open_issues": 132,
       "pushed_at": "2026-11-04T19:47:27Z",
       "license_spdx": "Apache-2.0",
       "latest_release": null,
@@ -116,12 +116,12 @@
         "OMNISECUR",
         "SYNTESIA"
       ],
-      "stars": 92177,
-      "open_issues": 18,
-      "pushed_at": "2026-11-19T16:41:29Z",
+      "stars": 92364,
+      "open_issues": 47,
+      "pushed_at": "2026-11-30T08:40:05Z",
       "license_spdx": "NOASSERTION",
-      "latest_release": "v2.5.0",
-      "release_date": "2026-11-18T09:13:14Z",
+      "latest_release": "v2.6.0",
+      "release_date": "2026-11-27T09:51:35Z",
       "archived": false,
       "status": "OK"
     },
@@ -133,9 +133,9 @@
         "SYNTESIA",
         "OMNISECUR"
       ],
-      "stars": 27566,
-      "open_issues": 1025,
-      "pushed_at": "2026-11-23T07:58:47Z",
+      "stars": 27834,
+      "open_issues": 1127,
+      "pushed_at": "2026-11-30T06:44:45Z",
       "license_spdx": "MIT",
       "latest_release": "code-scan-action-0.2.3",
       "release_date": "2026-11-18T19:00:08Z",
@@ -149,12 +149,12 @@
         "OMNISECUR",
         "SYNTESIA"
       ],
-      "stars": 63742,
-      "open_issues": 5494,
-      "pushed_at": "2026-11-23T08:31:31Z",
+      "stars": 64160,
+      "open_issues": 5591,
+      "pushed_at": "2026-11-30T08:36:01Z",
       "license_spdx": "NOASSERTION",
-      "latest_release": "v1.110.2",
-      "release_date": "2026-11-20T04:06:19Z",
+      "latest_release": "v1.111.1",
+      "release_date": "2026-11-29T00:04:20Z",
       "archived": false,
       "status": "OK"
     },
@@ -164,12 +164,12 @@
       "projects": [
         "OMNISECUR"
       ],
-      "stars": 45294,
-      "open_issues": 481,
-      "pushed_at": "2026-11-22T00:32:52Z",
+      "stars": 45607,
+      "open_issues": 507,
+      "pushed_at": "2026-11-29T00:33:12Z",
       "license_spdx": "MIT",
-      "latest_release": "1.2.24",
-      "release_date": "2026-11-20T01:10:26Z",
+      "latest_release": "cli==0.4.44",
+      "release_date": "2026-11-25T20:52:34Z",
       "archived": false,
       "status": "OK"
     },
@@ -179,9 +179,9 @@
       "projects": [
         "AMBRESSENCE"
       ],
-      "stars": 69363,
-      "open_issues": 981,
-      "pushed_at": "2026-11-18T07:24:33Z",
+      "stars": 69659,
+      "open_issues": 1036,
+      "pushed_at": "2026-11-27T15:43:44Z",
       "license_spdx": "Apache-2.0",
       "latest_release": "ts-v3.3.1",
       "release_date": "2026-09-25T17:36:35Z",
@@ -194,12 +194,12 @@
       "projects": [
         "VEILLE"
       ],
-      "stars": 265524,
-      "open_issues": 54388,
-      "pushed_at": "2026-11-23T08:31:52Z",
+      "stars": 267107,
+      "open_issues": 54656,
+      "pushed_at": "2026-11-30T08:39:48Z",
       "license_spdx": "MIT",
-      "latest_release": "v0.23.3",
-      "release_date": "2026-11-20T00:34:38Z",
+      "latest_release": "v0.23.5",
+      "release_date": "2026-11-28T03:20:13Z",
       "archived": false,
       "status": "OK"
     },
@@ -210,9 +210,9 @@
         "AMBRESSENCE",
         "SYNTESIA"
       ],
-      "stars": 41591,
-      "open_issues": 522,
-      "pushed_at": "2026-11-23T04:53:59Z",
+      "stars": 45951,
+      "open_issues": 435,
+      "pushed_at": "2026-11-30T08:23:01Z",
       "license_spdx": "Apache-2.0",
       "latest_release": "v0.6.1",
       "release_date": "2026-11-12T01:41:22Z",
@@ -225,9 +225,9 @@
       "projects": [
         "VEILLE"
       ],
-      "stars": 285785,
+      "stars": 289007,
       "open_issues": 0,
-      "pushed_at": "2026-11-22T11:00:05Z",
+      "pushed_at": "2026-11-28T12:36:09Z",
       "license_spdx": "MIT",
       "latest_release": null,
       "release_date": null,
